@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gravity Breakers Registration</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    max-width: 450px;
+    margin: auto;
+    background: #222;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+h1 {
+    text-align: center;
+    color: #b58aff;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border-radius: 7px;
+}
+
+button {
+    background: #9b59ff;
+    color: white;
+    border: none;
+    font-size: 17px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>GRAVITY BREAKERS</h1>
+<p>Dance Academy Registration Form</p>
+
+<form id="registration">
+
+<input type="text" placeholder="First Name" required>
+
+<input type="text" placeholder="Last Name" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<input type="email" placeholder="Email Address">
+
+<select required>
+<option value="">Dance Experience</option>
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Professional</option>
+</select>
+
+<button type="submit">Register Now</button>
+
+</form>
+
+</div>
+
+<script>
+document.getElementById("registration")
+.addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("This is a preview. Your registration has not been sent or saved yet.");
+});
+</script>
+
+</body>
+</html>
